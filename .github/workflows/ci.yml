@@ -80,11 +80,11 @@ jobs:
         toolchain: 1.89
         # comma-separated list of extra targets to install
         targets: ${{ matrix.extra_targets }}
-    - uses: taiki-e/install-action@501bf3595e5fdb7b77ce4ef5d2296dfecfe6602c
+    - uses: taiki-e/install-action@4fead11d320dd82fe0017341561c0da863a5896b
       with:
         tool: nextest
     - name: Install mold
-      uses: rui314/setup-mold@da13e0b42e392e3a45d1215033a2270b849d7d36
+      uses: rui314/setup-mold@994fdadcbca47d3bda98b229de2e82f050bd4bdf
       with:
         make-default: false
     - name: Build
